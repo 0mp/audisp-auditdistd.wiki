@@ -118,3 +118,11 @@ root@freebsd:/vagrant/provision/freebsd # sh run.sh
 (1279) [WARNING] Unable to receive welcome message from tls://192.168.10.12: Socket is not connected.
 (1279) [ERROR] Sandbox process exited ungracefully (pid=1280, exitcode=75).
 ```
+
+## Interrupting Linux auditdistd with SIGINT
+
+`dmesg` shows:
+
+```
+[ 2445.756657] auditdistd[14459]: segfault at 8 ip 000055e197f34f9a sp 00007ffc2a0f7bc0 error 4 in auditdistd[55e197f2a000+23000]
+```
